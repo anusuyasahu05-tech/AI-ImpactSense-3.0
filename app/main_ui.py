@@ -91,7 +91,7 @@ with st.form("prediction_form"):
         
     with col2:
         mmi = st.number_input("MMI (Instrument Intensity)", 0.0, 12.0, 6.0, help="Modified Mercalli Intensity.")
-        sig = st.number_input("Significance Score", 0.0, 1000.0, 100.0, help="Net impact score.")
+        sig = st.number_input("Significance Score", -1000.0, 1000.0, 100.0, step=1.0, help="Net impact score (can be negative).")
     
     submit = st.form_submit_button("🚀 Analyze Risk")
 
